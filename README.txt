@@ -1,5 +1,5 @@
 The purpose of this assignment: 
-ransform a static webpage into a live, functional Digital Clock using HTML, CSS, and JavaScript.📝 The Challenge
+Transform a static webpage into a live, functional Digital Clock using HTML, CSS, and JavaScript.📝 The Challenge
 Most of what we see on the web is "static"—it stays the same unless we change the code. Today, you are going to use JavaScript to create a "dynamic" application that talks to your computer’s internal clock and updates the screen in real-time.
 By the end of this project, you won't just have a clock; you'll have a tool that can switch between Standard Time (12-hour) and Military Time (24-hour) at the click of a button!
 
